@@ -1,0 +1,21 @@
+[Unit]
+Description=Kufar Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kufarbot
+Group=kufarbot
+WorkingDirectory=/opt/kufar-bot
+EnvironmentFile=-/opt/kufar-bot/.env
+ExecStart=/opt/kufar-bot/.venv/bin/python /opt/kufar-bot/main.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGINT
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

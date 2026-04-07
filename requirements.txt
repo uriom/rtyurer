@@ -1,0 +1,7 @@
+aiogram
+aiohttp
+beautifulsoup4
+aiosqlite
+python-dotenv
+pytest
+pytest-asyncio
